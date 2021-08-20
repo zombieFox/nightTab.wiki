@@ -1,6 +1,4 @@
-# Clearing cookies and cache
-
-No user data is sent anywhere, no remote database or central user management. All your data is saved to your browser.
+nightTab does not collect, store or send your data anywhere. All your data is saved locally to your browser.
 
 This means if you clear your browser cache or cookies nightTab will reset to its default state.
 

@@ -1,5 +1,3 @@
-# Recovering user settings and bookmarks
-
 In the event of a bug or loading issue, user settings and bookmarks saved when using nightTab can be recovered from the browser [local storage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage).
 
 1. Open nightTab

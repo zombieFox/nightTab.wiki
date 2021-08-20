@@ -1,5 +1,3 @@
-# No database
-
 nightTab is privacy first extension and does not save any user data on a remote database. All data is saved locally in the browser.
 
 Data controls can be found in ![Settings](image/icon/settings.svg) `Menu` > `Data`.
@@ -20,7 +18,7 @@ After selecting which parts of the backup JSON file to restore click `Import` to
 
 # Backup data
 
-You should frequently backup your settings. This can easily be done from the ![Settings](image/icon/settings.svg) `Menu` > `Data` > `Backup` > `Export Data`.
+Backup your nightTab setup frequently. This can easily be done from the ![Settings](image/icon/settings.svg) `Menu` > `Data` > `Backup` > `Export Data`.
 
 A backup [JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON#no_really_what_is_json) file will be saved to your device. This backup file will be named with a data and timestamp for easy reference, e.g. `nightTab backup - 2021.08.16 - 09 10 29.json`.
 

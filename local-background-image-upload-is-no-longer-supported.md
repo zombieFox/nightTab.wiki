@@ -1,5 +1,3 @@
-# Local background image upload is no longer supported
-
 _This change was made in nightTab 7.0.0_
 
 Allowing a user to upload local images has its benefits but also many drawbacks and issues.
