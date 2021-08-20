@@ -1,3 +1,5 @@
+# Setting nightTab as your Firefox homepage
+
 Firefox does not allow addons to replace the "homepage". However there is a workaround:
 
 - Open a new Firefox window
