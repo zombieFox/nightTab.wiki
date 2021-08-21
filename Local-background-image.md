@@ -12,4 +12,4 @@ Images can very easily exceed 5MB in size. Which is a problem when the same stor
 
 For the reasons above local image background upload controls have been dropped from the feature set.
 
-To use an image as a background you should link to the image using a URL. Just paste one or more URLs into the `Theme Background Image` input to change the background image. This method is the most reliable and uses the least amount of storage space.
+To use an image as a background you should [link to the image using a URL](https://github.com/zombieFox/nightTab/wiki/Setting-a-background-video-or-image). Just paste one or more URLs into the `Theme Background Image` input to change the background image. This method is the most reliable and uses the least amount of storage space.
