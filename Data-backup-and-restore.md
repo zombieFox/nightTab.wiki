@@ -20,7 +20,7 @@ After selecting which parts of the backup JSON file to restore click `Import` to
 
 Backup your nightTab setup frequently. This can easily be done from the ![Settings](image/settings.svg) `Menu` > `Data` > `Backup` > `Export Data`.
 
-A backup [JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON#no_really_what_is_json) file will be saved to your device. This backup file will be named with a data and timestamp for easy reference, e.g. `nightTab backup - 2021.08.16 - 09 10 29.json`.
+A backup [JSON](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON#no_really_what_is_json) file will be saved to your device. This backup file will be named with a date and timestamp for easy reference, e.g. `nightTab backup - 2021.08.16 - 09 10 29.json`.
 
 You can use this backup file to restore your settings on any device with nightTab installed.
 
