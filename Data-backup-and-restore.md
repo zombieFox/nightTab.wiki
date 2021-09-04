@@ -14,7 +14,7 @@ Use ![Settings](image/settings.svg) `Menu` > `Data` > `Restore` > `Import data` 
 
 After selecting which parts of the backup JSON file to restore click `Import` to complete the process.
 
-![nightTab Demo](image/import-data.gif)
+![nightTab Demo](image/data-import.gif)
 
 # Backup data
 
