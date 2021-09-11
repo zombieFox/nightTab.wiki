@@ -2,10 +2,17 @@
 
 Background images can be set under ![Settings](image/settings.svg) `Menu` > `Theme` > `Background` > `Image` > `URL`.
 
-Images should be hosted somewhere online. [Local files can not be used](https://github.com/zombieFox/nightTab/wiki/Local-background-image) as a background image.
+Images need to be hosted somewhere online. Uploading to [Imgur](https://imgur.com/) or [GitHub](https://github.com/) are good options to host files.
 
-Enter in multiple URLs for a random background image every time nightTab is opened.
+Add more than one URL separated by spaces or on new lines for a random background image on load.
 
+Unsplash is a great place to find background images. For example, for random images use this URL:
+
+https://source.unsplash.com/random/1920x1080/?night,day,sky
+
+Change the parameters after `.../random/` for [more Unsplash options](https://source.unsplash.com/).
+
+Loading times may vary depending on your connection or server load.
 
 # Background video
 
