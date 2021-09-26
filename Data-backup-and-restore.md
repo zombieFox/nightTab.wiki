@@ -4,7 +4,7 @@ Data controls can be found in ![Settings](image/settings.svg) `Menu` > `Data`.
 
 # Restore data
 
-Use ![Settings](image/settings.svg) `Menu` > `Data` > `Restore` > `Import data` to restore a nightTab backup JSON file.
+Use ![Settings](image/settings.svg) `Menu` > `Data` > `Restore` > `Import from file` to restore a nightTab backup JSON file.
 
 `Bookmarks`, `Theme` or `Settings` of a nightTab setup can be restored from a backup JSON file.
 
