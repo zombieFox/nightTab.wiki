@@ -12,4 +12,4 @@ Opera is not supported in this project as it [does not allow extensions](https:/
 
 **New tab override support by browsers**
 
-![voltTab screenshot](image/chrome-url-overrides-support.png)
+![overrides support](image/chrome-url-overrides-support.png)
